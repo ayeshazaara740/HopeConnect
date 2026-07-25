@@ -1,0 +1,6 @@
+.mobile-nav { display:none; }
+@media (max-width: 768px) {
+  .mobile-nav { display:block; }
+  .desktop-only { display:none; }
+  .hero h1 { font-size: 2.4rem; }
+}

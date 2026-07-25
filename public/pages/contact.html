@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Connect</a>
+        <div class="nav-links">
+          <a href="/campaigns">Campaigns</a>
+          <a href="/volunteer">Volunteer</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login" class="btn btn-secondary">Login</a>
+          <a href="/donate" class="btn btn-primary">Donate</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1>Get in Touch</h1>
+          <p style="color: var(--muted); margin-top: 0.5rem; max-width: 600px;">Have questions about HopeConnect, a campaign, or want to partner with us? Send us a message.</p>
+
+          <div style="margin-top: 2rem; display: grid; gap: 2rem; grid-template-columns: 1fr 1fr;">
+            <form id="contactForm" style="padding: 1.5rem; border-radius: 24px; background: rgba(255,255,255,0.08);">
+              <div style="display: grid; gap: 1rem;">
+                <div>
+                  <label style="display: block; margin-bottom: 0.5rem;">Name</label>
+                  <input type="text" name="name" placeholder="Your name" required style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white;" />
+                </div>
+
+                <div>
+                  <label style="display: block; margin-bottom: 0.5rem;">Email</label>
+                  <input type="email" name="email" placeholder="your@email.com" required style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white;" />
+                </div>
+
+                <div>
+                  <label style="display: block; margin-bottom: 0.5rem;">Subject</label>
+                  <input type="text" name="subject" placeholder="How can we help?" required style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white;" />
+                </div>
+
+                <div>
+                  <label style="display: block; margin-bottom: 0.5rem;">Message</label>
+                  <textarea name="message" placeholder="Your message..." rows="5" required style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white; resize: none;"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+              </div>
+            </form>
+
+            <div style="display: grid; gap: 1.5rem;">
+              <article class="contact-card glass">
+                <h3><i class="fa-solid fa-map-pin"></i> Location</h3>
+                <p>New Delhi, India</p>
+              </article>
+              <article class="contact-card glass">
+                <h3><i class="fa-solid fa-envelope"></i> Email</h3>
+                <p><a href="mailto:hello@hopeconnect.org">hello@hopeconnect.org</a></p>
+              </article>
+              <article class="contact-card glass">
+                <h3><i class="fa-solid fa-phone"></i> Phone</h3>
+                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Trusted giving for impact.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="/campaigns">Campaigns</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/about">About</a></li></ul></div>
+        <div><h4>Follow</h4><div class="social-links"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+      </div>
+    </footer>
+
+    <a class="btn btn-primary floating-btn" href="/donate"><i class="fa-solid fa-hand-holding-heart"></i> Donate</a>
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/app.js"></script>
+    <script>
+      document.getElementById('contactForm').addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const payload = Object.fromEntries(new FormData(event.target).entries());
+        const response = await fetch('/api/contacts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const result = await response.json();
+        alert(result.message || 'Message received!');
+        event.target.reset();
+      });
+    </script>
+  </body>
+</html>

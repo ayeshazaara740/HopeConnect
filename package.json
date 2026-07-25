@@ -1,0 +1,16 @@
+{
+  "name": "hopeconnect",
+  "version": "1.0.0",
+  "description": "HopeConnect – Smart NGO Donation & Volunteer Management Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node seedDatabase.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.6.3",
+    "dotenv": "^16.4.1"
+  }
+}

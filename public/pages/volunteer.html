@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Volunteer With Us | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Connect</a>
+        <div class="nav-links">
+          <a href="/campaigns">Campaigns</a>
+          <a href="/volunteer">Volunteer</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login" class="btn btn-secondary">Login</a>
+          <a href="/donate" class="btn btn-primary">Donate</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="page-hero text-center" style="max-width: 760px; margin: 0 auto;">
+            <h1>Join our volunteer community</h1>
+            <p>Bring your time, skills, and heart to campaigns that create lasting uplift for families and communities.</p>
+          </div>
+          <div class="grid grid-2" style="margin-top: 2rem; align-items:start;">
+            <div class="panel">
+              <form id="volunteerForm" novalidate>
+                <div class="grid grid-2">
+                  <div><label class="muted" for="name">Full Name</label><input class="input" id="name" name="name" required /></div>
+                  <div><label class="muted" for="email">Email</label><input class="input" id="email" name="email" type="email" required /></div>
+                </div>
+                <div class="grid grid-2" style="margin-top: 1rem;">
+                  <div><label class="muted" for="phone">Phone</label><input class="input" id="phone" name="phone" required /></div>
+                  <div><label class="muted" for="city">City</label><input class="input" id="city" name="city" required /></div>
+                </div>
+                <div style="margin-top: 1rem;"><label class="muted" for="skills">Skills</label><input class="input" id="skills" name="skills" placeholder="Teaching, healthcare, design, logistics..." required /></div>
+                <div class="grid grid-2" style="margin-top: 1rem;">
+                  <div><label class="muted" for="availability">Availability</label><select class="select" id="availability" name="availability"><option value="Weekends">Weekends</option><option value="Weekdays">Weekdays</option><option value="Flexible">Flexible</option></select></div>
+                  <div><label class="muted" for="language">Language</label><select class="select" id="language" name="language"><option value="English">English</option><option value="Hindi">Hindi</option><option value="Multiple">Multiple</option></select></div>
+                </div>
+                <div style="margin-top: 1rem;"><label class="muted" for="emergencyContact">Emergency Contact</label><input class="input" id="emergencyContact" name="emergencyContact" required /></div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;"><i class="fa-solid fa-hand-fist"></i> Register as Volunteer</button>
+              </form>
+            </div>
+            <div class="panel">
+              <h3>Why volunteer with HopeConnect?</h3>
+              <p class="muted">Each volunteer journey is meaningful, well-supported, and tied to visible outcomes.</p>
+              <div class="summary-card" style="margin-top: 1rem;"><strong>Flexible support</strong><p class="muted">Choose volunteering paths that match your skills and daily life.</p></div>
+              <div class="summary-card" style="margin-top: 1rem;"><strong>Community-first work</strong><p class="muted">Work alongside field teams and local leaders to create real change.</p></div>
+            </div>
+          </div>
+          <div id="volunteerStatus" class="success-card" style="display:none; margin-top: 2rem;" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="footer-wave"></div>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Trusted giving for impact.</p></div>
+        <div><h4>Quick Links</h4><ul><li><a href="/campaigns">Campaigns</a></li><li><a href="/donate">Donate</a></li><li><a href="/volunteer">Volunteer</a></li></ul></div>
+        <div><h4>About</h4><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+        <div><h4>Social</h4><div class="social-links"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a><a href="#"><i class="fa-brands fa-instagram"></i></a></div></div>
+      </div>
+    </footer>
+
+    <a class="btn btn-primary floating-btn" href="/donate"><i class="fa-solid fa-hand-holding-heart"></i> Donate</a>
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/volunteer.js"></script>
+  </body>
+</html>

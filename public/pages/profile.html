@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Connect</a>
+        <div class="nav-links">
+          <a href="/campaigns">Campaigns</a>
+          <a href="/volunteer">Volunteer</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login" class="btn btn-secondary">Login</a>
+          <a href="/donate" class="btn btn-primary">Donate</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1>My Profile</h1>
+
+          <div style="margin-top: 2rem; display: grid; gap: 2rem; grid-template-columns: 1fr 2fr;">
+            <div style="padding: 1.5rem; border-radius: 24px; background: rgba(255,255,255,0.08); text-align: center;">
+              <div style="width: 120px; height: 120px; margin: 0 auto 1rem; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--secondary)); display: flex; align-items: center; justify-content: center;">
+                <i class="fa-solid fa-user" style="font-size: 3rem;"></i>
+              </div>
+              <h2 style="margin: 0;">John Donor</h2>
+              <p class="badge" style="margin-top: 0.8rem; justify-content: center;"><i class="fa-solid fa-heart"></i> Active Supporter</p>
+              <button class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Edit Profile</button>
+            </div>
+
+            <div>
+              <article class="card glass" style="margin-bottom: 1.5rem;">
+                <h3>Donation History</h3>
+                <div style="margin-top: 1rem; display: grid; gap: 0.8rem;">
+                  <div style="padding: 0.8rem; border-radius: 16px; background: rgba(255,255,255,0.05);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;"><strong>Education for All</strong><span style="color: var(--primary);">₹5,000</span></div>
+                    <p class="meta">15 Dec 2024</p>
+                  </div>
+                  <div style="padding: 0.8rem; border-radius: 16px; background: rgba(255,255,255,0.05);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;"><strong>Clean Water Initiative</strong><span style="color: var(--primary);">₹2,000</span></div>
+                    <p class="meta">10 Dec 2024</p>
+                  </div>
+                  <div style="padding: 0.8rem; border-radius: 16px; background: rgba(255,255,255,0.05);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;"><strong>Medical Relief Camp</strong><span style="color: var(--primary);">₹1,500</span></div>
+                    <p class="meta">01 Dec 2024</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card glass">
+                <h3>Statistics</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem;">
+                  <div style="padding: 1rem; border-radius: 16px; background: rgba(45,212,191,0.15);">
+                    <strong style="font-size: 1.5rem; display: block;">₹8,500</strong>
+                    <p class="meta">Total Donated</p>
+                  </div>
+                  <div style="padding: 1rem; border-radius: 16px; background: rgba(124,58,237,0.15);">
+                    <strong style="font-size: 1.5rem; display: block;">3</strong>
+                    <p class="meta">Active Campaigns</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Trusted giving for impact.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="/campaigns">Campaigns</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/about">About</a></li></ul></div>
+        <div><h4>Follow</h4><div class="social-links"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+      </div>
+    </footer>
+
+    <a class="btn btn-primary floating-btn" href="/donate"><i class="fa-solid fa-hand-holding-heart"></i> Donate</a>
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

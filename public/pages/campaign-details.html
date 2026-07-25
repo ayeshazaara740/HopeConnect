@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campaign Details | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <style>
+      .category-gallery {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 0.9rem;
+        width: 100%;
+        margin-top: 1rem;
+      }
+      .category-gallery img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        height: auto;
+        object-fit: cover;
+        border-radius: 18px;
+        transition: transform 0.24s ease, box-shadow 0.24s ease;
+        cursor: pointer;
+        display: block;
+      }
+      .category-gallery img:hover {
+        transform: scale(1.03);
+      }
+      @media (max-width: 1199px) {
+        .category-gallery {
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 991px) {
+        .category-gallery {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 767px) {
+        .category-gallery {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 0.7rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Connect</a>
+        <div class="nav-links">
+          <a href="/campaigns">Campaigns</a>
+          <a href="/volunteer">Volunteer</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login" class="btn btn-secondary">Login</a>
+          <a href="/donate" class="btn btn-primary">Donate</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section" id="campaignDetail">
+        <div class="container">
+          <div class="grid grid-2">
+            <div>
+              <img id="campaignImage" src="/images/education/32.jpeg" alt="Campaign" class="img-cover" style="width: 100%; border-radius: 24px; height: 420px;" loading="lazy" />
+              <div class="category-gallery" id="categoryGallery" style="margin-top: 1rem;"></div>
+            </div>
+            <div>
+              <div class="badge" id="categoryBadge">Loading...</div>
+              <h1 id="campaignTitle" style="margin: 0.6rem 0 0.3rem;">Campaign Title</h1>
+              <p class="muted" id="campaignLocation">Location • Urgency</p>
+              <div class="summary-card" style="margin: 1.3rem 0;">
+                <div class="section-title" style="margin-bottom: 0.8rem;"><strong>Raised</strong><strong id="campaignRaised">₹0</strong></div>
+                <div class="progress"><span id="campaignProgress" style="width: 0%"></span></div>
+                <div class="grid grid-2" style="margin-top: 1rem;">
+                  <div><p class="muted" style="margin: 0;">Goal</p><strong id="campaignGoal">₹0</strong></div>
+                  <div><p class="muted" style="margin: 0;">Donors</p><strong id="campaignDonors">0</strong></div>
+                </div>
+              </div>
+              <div class="pill-row" id="campaignTags"></div>
+              <div class="hero-actions" style="margin-top: 1.2rem;">
+                <a href="/donate" class="btn btn-primary"><i class="fa-solid fa-heart"></i> Donate Now</a>
+                <a href="/volunteer" class="btn btn-secondary"><i class="fa-solid fa-hand-fist"></i> Volunteer</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-2" style="margin-top: 2rem;">
+            <div class="panel">
+              <h2>Complete story</h2>
+              <p id="campaignDescription" class="muted">Loading campaign details...</p>
+              <h3 style="margin-top: 1.5rem;">Objectives</h3>
+              <p id="campaignObjectives" class="muted">Community-centered impact planning.</p>
+              <h3 style="margin-top: 1.1rem;">Impact</h3>
+              <p id="campaignImpact" class="muted">Improved lives and stronger local resilience.</p>
+            </div>
+            <div class="panel">
+              <h2>At a glance</h2>
+              <div class="grid grid-2">
+                <div class="summary-card"><strong id="beneficiariesCount">500+</strong><p class="muted">Beneficiaries</p></div>
+                <div class="summary-card"><strong id="timelineLabel">6 weeks</strong><p class="muted">Timeline</p></div>
+                <div class="summary-card"><strong id="locationLabel">Delhi</strong><p class="muted">Location</p></div>
+                <div class="summary-card"><strong id="volunteerCount">12</strong><p class="muted">Volunteers</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="footer-wave"></div>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Trusted giving for impact.</p></div>
+        <div><h4>Quick Links</h4><ul><li><a href="/campaigns">Campaigns</a></li><li><a href="/donate">Donate</a></li><li><a href="/volunteer">Volunteer</a></li></ul></div>
+        <div><h4>About</h4><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+        <div><h4>Social</h4><div class="social-links"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a><a href="#"><i class="fa-brands fa-instagram"></i></a></div></div>
+      </div>
+    </footer>
+
+    <a class="btn btn-primary floating-btn" href="/donate"><i class="fa-solid fa-hand-holding-heart"></i> Donate</a>
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/site-data.js"></script>
+    <script src="/js/app.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const routeToken = new URLSearchParams(window.location.search).get('id') || window.location.pathname.split('/').filter(Boolean).pop() || '1';
+        const normalizedToken = String(routeToken).toLowerCase();
+
+        const staticCampaigns = Object.entries(HOPECONNECT_CATEGORIES).map(([key, category], index) => ({
+          _id: key,
+          title: category.title,
+          category: category.label,
+          description: category.description,
+          goal: category.goal,
+          raised: category.raised,
+          donors: Math.max(80, Math.round(category.raised / 500)),
+          location: index % 2 === 0 ? 'Delhi, India' : 'Mumbai, India',
+          urgency: index % 3 === 0 ? 'Urgent' : 'Active',
+          tags: [category.label, 'Community', 'Impact'],
+          featured: index < 6,
+          slug: category.slug
+        }));
+
+        const campaign = staticCampaigns.find((item) => {
+          const categoryValue = String(item.category).toLowerCase();
+          const searchValue = String(item.slug || item._id).toLowerCase();
+          return item._id === routeToken || searchValue === normalizedToken || categoryValue.includes(normalizedToken) || (normalizedToken === '1' && item.featured);
+        }) || staticCampaigns[0];
+
+        const progress = Math.min(100, Math.round((campaign.raised / campaign.goal) * 100));
+        document.getElementById('campaignTitle').textContent = campaign.title;
+        const categoryValue = (campaign.category || '').toLowerCase();
+        const categoryKey = categoryValue.includes('health') || categoryValue.includes('medical') ? 'healthcare' : categoryValue.includes('food') ? 'food' : categoryValue.includes('women') ? 'women' : categoryValue.includes('animal') ? 'animals' : categoryValue.includes('environment') ? 'environment' : categoryValue.includes('disaster') ? 'disaster' : categoryValue.includes('child') ? 'children' : 'education';
+        const categoryData = HOPECONNECT_CATEGORIES[categoryKey] || HOPECONNECT_CATEGORIES.education;
+        document.getElementById('campaignImage').src = hopeImage(categoryKey, 0);
+        const gallery = document.getElementById('categoryGallery');
+        if (gallery) {
+          gallery.innerHTML = (categoryData.images || []).map((imageNumber) => {
+            const imageSrc = `/images/${encodeURIComponent(categoryData.folder)}/${imageNumber}.jpeg`;
+            return `<img src="${imageSrc}" alt="${campaign.category} gallery" loading="lazy" data-lightbox />`;
+          }).join('');
+        }
+        document.getElementById('categoryBadge').textContent = campaign.category;
+        document.getElementById('campaignLocation').textContent = `${campaign.location} • ${campaign.urgency}`;
+        document.getElementById('campaignRaised').textContent = `₹${campaign.raised.toLocaleString()}`;
+        document.getElementById('campaignGoal').textContent = `₹${campaign.goal.toLocaleString()}`;
+        document.getElementById('campaignDonors').textContent = campaign.donors;
+        document.getElementById('campaignProgress').style.width = `${progress}%`;
+        document.getElementById('campaignDescription').textContent = campaign.description;
+        document.getElementById('campaignObjectives').textContent = `Support ${campaign.category.toLowerCase()} access, care, and long-term resilience for underserved communities.`;
+        document.getElementById('campaignImpact').textContent = `Every donation helps fund direct relief, training, and community-led support with measurable progress.`;
+        document.getElementById('beneficiariesCount').textContent = `${Math.max(120, campaign.goal / 1000)}+`;
+        document.getElementById('timelineLabel').textContent = `${Math.max(4, Math.round(campaign.goal / 25000))} weeks`;
+        document.getElementById('locationLabel').textContent = campaign.location.split(',')[0] || 'India';
+        document.getElementById('volunteerCount').textContent = Math.max(8, Math.round(campaign.donors / 20));
+        document.getElementById('campaignTags').innerHTML = (campaign.tags || []).map(tag => `<span class="badge">${tag}</span>`).join('');
+      });
+    </script>
+  </body>
+</html>

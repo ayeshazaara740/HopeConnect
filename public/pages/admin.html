@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/dashboard.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Connect Admin</a>
+        <div class="nav-links">
+          <a href="/admin" class="btn btn-secondary">Dashboard</a>
+          <a href="/" class="btn btn-primary">Exit Admin</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1>Admin Dashboard</h1>
+          <p style="color: var(--muted);">Manage campaigns, donations, volunteers, and platform content.</p>
+
+          <div class="dashboard-shell" style="margin-top: 2rem;">
+            <div class="grid grid-3">
+              <article class="metric glass">
+                <div>
+                  <p style="color: var(--muted); margin: 0;">Total Campaigns</p>
+                  <strong style="font-size: 1.8rem;">250</strong>
+                </div>
+                <div style="text-align: right; color: var(--primary); font-size: 1.5rem;"><i class="fa-solid fa-chart-pie"></i></div>
+              </article>
+              <article class="metric glass">
+                <div>
+                  <p style="color: var(--muted); margin: 0;">Total Donations</p>
+                  <strong style="font-size: 1.8rem;">₹2.5Cr</strong>
+                </div>
+                <div style="text-align: right; color: var(--accent); font-size: 1.5rem;"><i class="fa-solid fa-wallet"></i></div>
+              </article>
+              <article class="metric glass">
+                <div>
+                  <p style="color: var(--muted); margin: 0;">Verified Volunteers</p>
+                  <strong style="font-size: 1.8rem;">9,500</strong>
+                </div>
+                <div style="text-align: right; color: var(--secondary); font-size: 1.5rem;"><i class="fa-solid fa-users"></i></div>
+              </article>
+            </div>
+
+            <div class="grid grid-2">
+              <article class="panel glass">
+                <h3>Management Tools</h3>
+                <div style="display: grid; gap: 0.8rem; margin-top: 1rem;">
+                  <a href="#" class="btn btn-secondary" style="justify-content: flex-start;"><i class="fa-solid fa-plus"></i> Create Campaign</a>
+                  <a href="#" class="btn btn-secondary" style="justify-content: flex-start;"><i class="fa-solid fa-pencil"></i> Edit Campaigns</a>
+                  <a href="#" class="btn btn-secondary" style="justify-content: flex-start;"><i class="fa-solid fa-envelope"></i> Contact Messages</a>
+                  <a href="#" class="btn btn-secondary" style="justify-content: flex-start;"><i class="fa-solid fa-download"></i> Export Reports</a>
+                </div>
+              </article>
+
+              <article class="panel glass">
+                <h3>Pending Approvals</h3>
+                <div style="margin-top: 1rem; display: grid; gap: 0.8rem;">
+                  <div style="padding: 0.8rem; border-radius: 12px; background: rgba(255,255,255,0.05);">
+                    <div style="display: flex; justify-content: space-between;"><strong>12 New Volunteers</strong><span class="badge">Pending</span></div>
+                    <p class="meta">Awaiting verification</p>
+                  </div>
+                  <div style="padding: 0.8rem; border-radius: 12px; background: rgba(255,255,255,0.05);">
+                    <div style="display: flex; justify-content: space-between;"><strong>5 Contact Messages</strong><span class="badge">New</span></div>
+                    <p class="meta">Requires response</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <article class="panel glass">
+              <h3>Recent Activity</h3>
+              <div style="margin-top: 1rem; display: grid; gap: 0.8rem;">
+                <div style="padding: 0.8rem; border-radius: 12px; background: rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center;">
+                  <span><i class="fa-solid fa-check"></i> Campaign "Education Drive" reached target</span>
+                  <p class="meta">2 hours ago</p>
+                </div>
+                <div style="padding: 0.8rem; border-radius: 12px; background: rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center;">
+                  <span><i class="fa-solid fa-user-plus"></i> 45 new users registered</span>
+                  <p class="meta">4 hours ago</p>
+                </div>
+                <div style="padding: 0.8rem; border-radius: 12px; background: rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center;">
+                  <span><i class="fa-solid fa-donate"></i> ₹1,50,000 donated today</span>
+                  <p class="meta">6 hours ago</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Admin Panel</p></div>
+        <div><h4>Links</h4><ul><li><a href="/">Back to Home</a></li></ul></div>
+      </div>
+    </footer>
+
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

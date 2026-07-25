@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Campaigns | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Connect</a>
+        <div class="nav-links">
+          <a href="/campaigns">Campaigns</a>
+          <a href="/volunteer">Volunteer</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login" class="btn btn-secondary">Login</a>
+          <a href="/donate" class="btn btn-primary">Donate</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="page-hero">
+            <h1>Campaigns that create lasting impact</h1>
+            <p>Browse current efforts across education, healthcare, women’s empowerment, disaster relief, and environmental protection.</p>
+          </div>
+          <div class="form-card" style="display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0;">
+            <input type="text" class="input" placeholder="Search campaigns..." style="flex: 1; min-width: 220px;" />
+            <select class="select" style="max-width: 240px;">
+              <option value="">All Categories</option>
+              <option value="Education">Education</option>
+              <option value="Healthcare">Healthcare</option>
+              <option value="Food">Food Security</option>
+              <option value="Disaster Relief">Disaster Relief</option>
+              <option value="Women">Women Empowerment</option>
+              <option value="Animals">Animal Welfare</option>
+              <option value="Environment">Environment</option>
+            </select>
+          </div>
+          <div id="campaignList" class="grid grid-3"></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="footer-wave"></div>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Trusted giving for impact.</p></div>
+        <div><h4>Quick Links</h4><ul><li><a href="/campaigns">Campaigns</a></li><li><a href="/donate">Donate</a></li><li><a href="/volunteer">Volunteer</a></li></ul></div>
+        <div><h4>About</h4><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+        <div><h4>Social</h4><div class="social-links"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a><a href="#"><i class="fa-brands fa-instagram"></i></a></div></div>
+      </div>
+    </footer>
+
+    <a class="btn btn-primary floating-btn" href="/donate"><i class="fa-solid fa-hand-holding-heart"></i> Donate</a>
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/site-data.js"></script>
+    <script src="/js/app.js"></script>
+    <script src="/js/campaign.js"></script>
+  </body>
+</html>

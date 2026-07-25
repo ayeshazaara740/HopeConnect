@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <style>
+      .faq-item { cursor: pointer; padding: 1.2rem; border-radius: 16px; background: rgba(255,255,255,0.08); margin-bottom: 0.8rem; transition: background .25s ease; }
+      .faq-item:hover { background: rgba(255,255,255,0.12); }
+      .faq-item.open .faq-answer { display: block; }
+      .faq-answer { display: none; margin-top: 1rem; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Bridge</a>
+        <div class="nav-links">
+          <a href="/campaigns">Campaigns</a>
+          <a href="/volunteer">Volunteer</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login" class="btn btn-secondary">Login</a>
+          <a href="/donate" class="btn btn-primary">Donate</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div style="max-width: 700px; margin: 0 auto;">
+            <h1>Frequently Asked Questions</h1>
+            <p style="color: var(--muted);">Find answers to common questions about HopeConnect, donations, and volunteering.</p>
+
+            <div style="margin-top: 2rem;">
+              <div class="faq-item" onclick="this.classList.toggle('open')">
+                <h3 style="margin: 0; display: flex; justify-content: space-between; align-items: center;">
+                  How does HopeConnect ensure my donation reaches the campaign?
+                  <span style="color: var(--primary);">+</span>
+                </h3>
+                <p class="faq-answer">All donations are processed securely through our payment gateway. You receive a receipt immediately, and your funds are transferred to the campaign within 48 hours. You can track the impact in real-time on the campaign page.</p>
+              </div>
+
+              <div class="faq-item" onclick="this.classList.toggle('open')">
+                <h3 style="margin: 0; display: flex; justify-content: space-between; align-items: center;">
+                  Can I make an anonymous donation?
+                  <span style="color: var(--primary);">+</span>
+                </h3>
+                <p class="faq-answer">Yes! When donating, you can check the "Make this donation anonymous" option. Your name won't appear in the recent donors list, though we'll still send you a receipt to your email.</p>
+              </div>
+
+              <div class="faq-item" onclick="this.classList.toggle('open')">
+                <h3 style="margin: 0; display: flex; justify-content: space-between; align-items: center;">
+                  How do I register as a volunteer?
+                  <span style="color: var(--primary);">+</span>
+                </h3>
+                <p class="faq-answer">Navigate to the Volunteer page, fill out the registration form with your skills and availability, and submit. Our team will review your application and contact you within 3-5 business days to discuss opportunities.</p>
+              </div>
+
+              <div class="faq-item" onclick="this.classList.toggle('open')">
+                <h3 style="margin: 0; display: flex; justify-content: space-between; align-items: center;">
+                  What campaigns can I donate to?
+                  <span style="color: var(--primary);">+</span>
+                </h3>
+                <p class="faq-answer">Browse our Campaigns page to see all active campaigns. You can filter by category (Education, Healthcare, Food, Disaster Relief, etc.) and choose any campaign that resonates with you.</p>
+              </div>
+
+              <div class="faq-item" onclick="this.classList.toggle('open')">
+                <h3 style="margin: 0; display: flex; justify-content: space-between; align-items: center;">
+                  Do you offer recurring donations?
+                  <span style="color: var(--primary);">+</span>
+                </h3>
+                <p class="faq-answer">Yes! You can set up monthly recurring donations on the Donate page. You can modify or cancel your recurring donation anytime from your profile.</p>
+              </div>
+
+              <div class="faq-item" onclick="this.classList.toggle('open')">
+                <h3 style="margin: 0; display: flex; justify-content: space-between; align-items: center;">
+                  How can I get involved if I can't donate?
+                  <span style="color: var(--primary);">+</span>
+                </h3>
+                <p class="faq-answer">There are many ways to help! You can volunteer your time and skills, share campaigns on social media, attend events, or contribute in-kind donations. Register as a volunteer to explore opportunities.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Trusted giving for impact.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="/campaigns">Campaigns</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/about">About</a></li></ul></div>
+        <div><h4>Follow</h4><div class="social-links"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+      </div>
+    </footer>
+
+    <a class="btn btn-primary floating-btn" href="/donate"><i class="fa-solid fa-hand-holding-heart"></i> Donate</a>
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

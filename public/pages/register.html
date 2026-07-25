@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | HopeConnect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="navbar-brand"><span>Hope</span>Bridge</a>
+        <div class="nav-links">
+          <a href="/campaigns">Campaigns</a>
+          <a href="/volunteer">Volunteer</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login" class="btn btn-secondary">Login</a>
+          <a href="/donate" class="btn btn-primary">Donate</a>
+        </div>
+        <button class="btn btn-secondary menu-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section" style="min-height: 80vh; display: flex; align-items: center;">
+        <div class="container">
+          <div style="max-width: 500px; margin: 0 auto; padding: 2rem; border-radius: 24px; background: rgba(255,255,255,0.08);">
+            <h1 style="text-align: center;">Create Account</h1>
+            <p style="text-align: center; color: var(--muted); margin-top: 0.5rem;">Join HopeConnect to start giving and volunteering.</p>
+
+            <form id="authForm" data-mode="register" style="margin-top: 2rem; display: grid; gap: 1rem;">
+              <div>
+                <label style="display: block; margin-bottom: 0.5rem;">Full Name</label>
+                <input type="text" name="name" placeholder="Your Name" required style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white;" />
+              </div>
+
+              <div>
+                <label style="display: block; margin-bottom: 0.5rem;">Email</label>
+                <input type="email" name="email" placeholder="you@example.com" required style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white;" />
+              </div>
+
+              <div>
+                <label style="display: block; margin-bottom: 0.5rem;">City</label>
+                <input type="text" name="city" placeholder="Your City" style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white;" />
+              </div>
+
+              <div>
+                <label style="display: block; margin-bottom: 0.5rem;">Password</label>
+                <input type="password" name="password" placeholder="••••••••" required style="width: 100%; padding: 0.8rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: white;" />
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; margin-top: 1rem;">Create Account</button>
+            </form>
+
+            <div id="authStatus" style="margin-top: 1.5rem; padding: 1rem; border-radius: 16px; background: rgba(255,255,255,0.08); text-align: center; color: var(--muted); display: none;"></div>
+
+            <p style="text-align: center; color: var(--muted); margin-top: 1.5rem;">Already have an account? <a href="/login" style="color: var(--primary);">Login here</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h4>HopeConnect</h4><p>Trusted giving for impact.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="/campaigns">Campaigns</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/about">About</a></li></ul></div>
+        <div><h4>Follow</h4><div class="social-links"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+      </div>
+    </footer>
+
+    <button class="btn btn-secondary back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/auth.js"></script>
+  </body>
+</html>
